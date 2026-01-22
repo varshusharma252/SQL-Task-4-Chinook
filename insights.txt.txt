@@ -1,0 +1,7 @@
+SQL Task 4 – Business Insights (Chinook Database)
+
+1. Top-selling products generate a major share of total revenue, indicating that focusing on high-performing products can significantly improve business profitability.
+
+2. Certain music genres contribute more revenue than others, suggesting that category-level analysis is important for product and marketing strategy.
+
+3. Some customers have never placed any orders, which highlights an opportunity for targeted marketing campaigns and customer engagement.
